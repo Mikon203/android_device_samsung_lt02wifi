@@ -20,5 +20,5 @@ DEVICE_PATH := device/samsung/lt02wifi
 # Inherit common BoardConfig
 include device/samsung/lt02-common/BoardConfigCommon.mk
 
-# OTA
-TARGET_OTA_ASSERT_DEVICE := lt02wifi
+# OTA: TWRP reports the SM-T210 as lt02; product build remains lt02wifi.
+TARGET_OTA_ASSERT_DEVICE := lt02,lt02wifi
